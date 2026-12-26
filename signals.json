@@ -1,100 +1,100 @@
 {
-  "last_updated": "2026-12-25T14:24:34.765482+00:00",
+  "last_updated": "2026-12-26T13:53:42.301348+00:00",
   "signals": {
     "AAPL": {
       "signal": "BUY",
-      "score": 0.324,
-      "confidence": 75.9,
+      "score": 0.091,
+      "confidence": 79.1,
       "article_count": 20,
-      "top_headline": "How Long Has The KOMP ETF Taken To Recover?",
+      "top_headline": "Nvidia Is Down 24% and the Rest of the S&P 500 Is Finally Winning",
       "display_name": "AAPL"
     },
     "MSFT": {
-      "signal": "HOLD",
-      "score": 0.014,
-      "confidence": 72.9,
+      "signal": "BUY",
+      "score": 0.149,
+      "confidence": 76.8,
       "article_count": 14,
-      "top_headline": "Opinion: OpenAI May \u201cHave to Accept the Valuation of $700 Billion\u201d Instead of $1.25 Trillion. Microsoft\u2019s Stake Shrinks With It",
+      "top_headline": "Big Tech\u2019s Buybacks Have Collapsed This Year. That Cash Is \u201cFlowing Into the Microns,\u201d per Josh Brown",
       "display_name": "MSFT"
     },
     "GOOG": {
       "signal": "HOLD",
-      "score": -0.03,
-      "confidence": 85.5,
-      "article_count": 12,
-      "top_headline": "Alphabet (GOOGL), Why Is It Drawing Fresh Attention Now?",
+      "score": -0.145,
+      "confidence": 79.1,
+      "article_count": 13,
+      "top_headline": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
       "display_name": "GOOG"
     },
     "AMZN": {
-      "signal": "BUY",
-      "score": 0.111,
-      "confidence": 81.7,
-      "article_count": 12,
-      "top_headline": "5 Stocks That Will Make You Rich Over the Next 5 Years",
+      "signal": "HOLD",
+      "score": -0.078,
+      "confidence": 78.8,
+      "article_count": 13,
+      "top_headline": "Amazon.com (AMZN) Cancels $45 Million Sam Altman Biopic",
       "display_name": "AMZN"
     },
     "TSLA": {
       "signal": "BUY",
-      "score": 0.071,
-      "confidence": 74.6,
-      "article_count": 18,
-      "top_headline": "Tesla at $392: Still My Most Annoying, Unshakeable Buy",
+      "score": 0.067,
+      "confidence": 74.9,
+      "article_count": 16,
+      "top_headline": "Tesla \u201cHas Not Assumed Product Liability\u201d for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?",
       "display_name": "TSLA"
     },
     "NVDA": {
-      "signal": "SELL",
-      "score": -0.169,
-      "confidence": 76.1,
-      "article_count": 16,
-      "top_headline": "Nvidia\u2019s Worst Quarter Since 2022 Could End in a Bull Market",
+      "signal": "HOLD",
+      "score": -0.204,
+      "confidence": 79.0,
+      "article_count": 17,
+      "top_headline": "Vertiv Holdings Co Is 16% of a $3.2 Billion Fund\u2019s Stock Portfolio. It\u2019s Fallen 23% Since Sept. 30",
       "display_name": "NVDA"
     },
     "META": {
       "signal": "BUY",
-      "score": 0.184,
-      "confidence": 85.5,
-      "article_count": 9,
-      "top_headline": "Worrying News For Meta Stock Fans",
+      "score": 0.329,
+      "confidence": 55.2,
+      "article_count": 7,
+      "top_headline": "Robinhood Is Up 17% in a Month. Are AI Trading Agents Really That Good?",
       "display_name": "META"
     },
     "JPM": {
       "signal": "HOLD",
-      "score": 0.036,
-      "confidence": 75.0,
+      "score": -0.08,
+      "confidence": 68.9,
       "article_count": 20,
       "top_headline": "Bank Stocks Just Entered a Bear Market\u2014Here\u2019s Why Hedge Funds Are Betting on These 5 Stocks",
       "display_name": "JPM"
     },
     "V": {
       "signal": "BUY",
-      "score": 0.488,
-      "confidence": 77.5,
-      "article_count": 17,
-      "top_headline": "U.S. Holiday Sales Jump 5.7%: Is Mastercard Positioned to Gain?",
+      "score": 0.331,
+      "confidence": 79.5,
+      "article_count": 16,
+      "top_headline": "Visa Sees Canadian E-Commerce Growth Outpace U.S.: A Growth Catalyst?",
       "display_name": "V"
     },
     "JNJ": {
-      "signal": "BUY",
-      "score": 0.148,
-      "confidence": 73.0,
+      "signal": "HOLD",
+      "score": 0.018,
+      "confidence": 72.6,
       "article_count": 20,
       "top_headline": "Merck Stock: What Happens If Keytruda Sales Start Falling?",
       "display_name": "JNJ"
     },
     "GC=F": {
       "signal": "BUY",
-      "score": 0.379,
-      "confidence": 82.6,
-      "article_count": 18,
-      "top_headline": "S&P/TSX Composite Index Extends Gains to Two-Week High As Healthcare Stocks Rise",
+      "score": 0.122,
+      "confidence": 82.1,
+      "article_count": 19,
+      "top_headline": "Gold Is Heading for Its Worst Year Since 2013\u20142 Ways to Play It in 2027",
       "display_name": "Gold"
     },
     "CL=F": {
       "signal": "BUY",
-      "score": 0.081,
-      "confidence": 90.5,
+      "score": 0.361,
+      "confidence": 89.9,
       "article_count": 17,
-      "top_headline": "Dollar Slips as Stocks Rally and Crude Prices Fall",
+      "top_headline": "Shares fall in Japan and China after US stocks finish a second straight winning week",
       "display_name": "Oil"
     },
     "SI=F": {
@@ -106,19 +106,19 @@
       "display_name": "Silver"
     },
     "BTC-USD": {
-      "signal": "HOLD",
-      "score": 0.044,
-      "confidence": 73.3,
-      "article_count": 16,
+      "signal": "SELL",
+      "score": -0.495,
+      "confidence": 87.1,
+      "article_count": 17,
       "top_headline": "Crypto\u2019s Christmas Wishlist: What the Industry Needs to Make a Comeback in 2027",
       "display_name": "BTC"
     },
     "ETH-USD": {
-      "signal": "BUY",
-      "score": 0.278,
-      "confidence": 89.7,
-      "article_count": 14,
-      "top_headline": "Bitmine Immersion Technologies (BMNR) Stock May Be A Bargain Following Pay Package News",
+      "signal": "HOLD",
+      "score": -0.062,
+      "confidence": 80.2,
+      "article_count": 15,
+      "top_headline": "Bitcoin slips as rebound stalls, heads for 17% drop in December",
       "display_name": "ETH"
     }
   }
